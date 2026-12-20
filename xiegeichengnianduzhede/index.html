@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成人向虚构情感文本_原创虚构叙事作品展示_私密主题创作与阅读</title>
+<meta name="description" content="面向成年读者的虚构情感叙事作品站，汇集原创含蓄文本、角色设定与创作手记，提供匿名阅读、收藏与标签筛选体验。">
+<meta name="keywords" content="成人向虚构文本,原创叙事作品,情感文学,角色设定,创作手记">
+<style>
+:root{
+  --brand:#6d4aff;
+  --brand-dark:#4b2fd1;
+  --brand-soft:#efeaff;
+  --accent:#ff7a59;
+  --ink:#1d1b2e;
+  --ink-soft:#55506e;
+  --line:#e3dff0;
+  --bg:#faf9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(45,30,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,249,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.menu ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+nav.menu a{color:var(--ink-soft);font-size:.94rem;padding:.35rem .2rem;border-bottom:2px solid transparent}
+nav.menu a:hover,nav.menu a:focus{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:1rem;color:var(--brand-dark);cursor:pointer}
+.age-tag{font-size:.75rem;background:#fff3ee;color:#c14a22;border:1px solid #ffd9c9;border-radius:999px;padding:.15rem .6rem;white-space:nowrap}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,#e6dfff 0%,transparent 60%),
+    radial-gradient(700px 380px at 92% 10%,#ffe6dd 0%,transparent 55%),
+    linear-gradient(180deg,#faf9fd,#f4f1fc);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:.3rem .8rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.35;margin:.2rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.6rem;max-width:38em}
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(109,74,255,.32)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.2rem 0 .6rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+.tag-line{font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-wrap{position:relative;margin-left:auto;min-width:220px}
+.search-wrap input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(109,74,255,.15)}
+.search-wrap::after{content:"⌕";position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--ink-soft)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#ece8fb}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{position:absolute;left:.8rem;top:.8rem;background:rgba(29,27,46,.78);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:999px}
+.card-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5}
+.card-body p{margin:0;font-size:.89rem;color:var(--ink-soft)}
+.card-meta{display:flex;gap:.6rem;font-size:.76rem;color:#8b86a3;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.actions{display:flex;gap:.5rem;align-items:center;padding:.7rem 1.1rem 1rem;border-top:1px dashed var(--line)}
+.action-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.action-btn.liked{background:#ffe9f0;border-color:#ffc3d6;color:#c72d61;font-weight:600}
+.action-btn.faved{background:var(--brand-soft);border-color:#cfc3ff;color:var(--brand-dark);font-weight:600}
+
+/* featured split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split h3{margin-top:0;font-size:1.2rem}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem}
+.split li{margin-bottom:.45rem}
+
+/* timeline / notes */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem}
+.note h3{font-size:1rem;margin:0 0 .4rem}
+.note p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.note time{font-size:.76rem;color:#8b86a3;display:block;margin-bottom:.4rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-dark)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* footer */
+footer.site{background:#221f36;color:#cfcae3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.5rem;font-size:.86rem}
+footer a{color:#cfcae3}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#221f36;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .35s ease;z-index:99;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:0 8px 20px rgba(109,74,255,.4);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  nav.menu{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:0 1rem;max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow)}
+  nav.menu.open{max-height:320px;padding:.8rem 1rem 1rem}
+  nav.menu ul{flex-direction:column;gap:.2rem}
+  nav.menu a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .search-wrap{margin-left:0;width:100%}
+  header.site{position:sticky}
+  .head-inner{flex-wrap:wrap}
+  .grid{grid-template-columns:1fr}
+  footer{padding-bottom:4rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container head-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>今夜书阁</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">☰ 菜单</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品展区</a></li>
+        <li><a href="#feature">编辑精选</a></li>
+        <li><a href="#logs">创作手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于书阁</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">成人向虚构叙事 · 阅读与创作</span>
+        <h1>写给成年读者的<em>私密情感文本</em>，在虚构里安放复杂的欲望与心境</h1>
+        <p class="lead">
+          深夜书阁是一个面向成年读者的虚构情感叙事站点。我们收录原创小说式文本、人物设定与阅读札记，
+          以克制的笔触描写亲密关系、情绪的转折与自我认知的变化。所有内容均为虚构创作，以文学阅读为第一目的。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#works">浏览作品展区</a>
+          <a class="btn btn-ghost" href="#about">阅读须知</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>虚构文本条目</span></div>
+          <div><strong>48</strong><span>人物设定札记</span></div>
+          <div><strong>12</strong><span>连载专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70"
+             alt="夜晚灯光下的书架与翻阅打开的书本，对应虚构情感文本阅读场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-line">WORKS · 虚构文本展区</span>
+        <h2>按标签浏览原创虚构文本</h2>
+        <p>使用标签与搜索快速定位你感兴趣的题材方向。所有条目均由站内编辑整理，内容为虚构叙事，仅面向已成年读者。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="都市">都市情感</button>
+        <button class="chip" data-tag="校园">校园虚构</button>
+        <button class="chip" data-tag="悬疑">悬疑氛围</button>
+        <button class="chip" data-tag="成长">自我成长</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="skip">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或标签…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="校园" data-title="雨夜图书馆的第七排书架">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70"
+                 alt="昏暗灯光下图书馆书架之间的走廊，对应校园虚构文本场景" loading="lazy">
+            <span class="badge">校园虚构</span>
+          </figure>
+          <div class="card-body">
+            <h3>雨夜图书馆的第七排书架</h3>
+            <p>一场持续的秋雨把两个人的对话拖得很长，情绪在书页翻动之间缓慢靠近。</p>
+            <div class="card-meta"><span>约 6,200 字</span><span>连载 3/8</span><span>情感张力</span></div>
+          </div>
+          <div class="actions">
+            <button class="action-btn like" data-count="128">♡ <span class="num">128</span></button>
+            <button class="action-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="凌晨两点的便利店与旧唱片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="深夜城市街道灯光，对应都市情感虚构文本氛围" loading="lazy">
+            <span class="badge">都市情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>凌晨两点的便利店与旧唱片</h3>
+            <p>加班后的偶遇，两个陌生人因为一张唱片听完了一整桌的沉默与试探。</p>
+            <div class="card-meta"><span>约 5,400 字</span><span>完结</span><span>慢热</span></div>
+          </div>
+          <div class="actions">
+            <button class="action-btn like" data-count="96">♡ <span class="num">96</span></button>
+            <button class="action-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="玻璃房里的一封未寄出的信">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=700&q=70"
+                 alt="雾气玻璃与室内暖光，对应悬疑氛围虚构叙事文本" loading="lazy">
+            <span class="badge">悬疑氛围</span>
+          </figure>
+          <div class="card-body">
+            <h3>玻璃房里的一封未寄出的信</h3>
+            <p>一封没有寄出的信牵出三段关系，叙述在回忆与现实之间不断翻转。</p>
+            <div class="card-meta"><span>约 8,100 字</span><span>连载 5/12</span><span>反转</span></div>
+          </div>
+          <div class="actions">
+            <button class="action-btn like" data-count="214">♡ <span class="num">214</span></button>
+            <button class="action-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成长" data-title="她把名字还给了自己">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70"
+                 alt="桌面上的笔记本与窗边光线，对应自我成长主题虚构文本" loading="lazy">
+            <span class="badge">自我成长</span>
+          </figure>
+          <div class="card-body">
+            <h3>她把名字还给了自己</h3>
+            <p>关于边界、拒绝与重新命名的故事，一次向内审视的漫长独白。</p>
+            <div class="card-meta"><span>约 4,800 字</span><span>完结</span><span>治愈向</span></div>
+          </div>
+          <div class="actions">
+            <button class="action-btn like" data-count="77">♡ <span class="num">77</span></button>
+            <button class="action-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="天台上的第三个人">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=700&q=70"
+                 alt="城市高楼天台夜景，对应都市情感虚构文本的叙事场景" loading="lazy">
+            <span class="badge">都市情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>天台上的第三个人</h3>
+            <p>三个人的秘密在同一栋楼里彼此交错，谁先说出口谁就失去位置。</p>
+            <div class="card-meta"><span>约 7,300 字</span><span>连载 2/6</span><span>群像</span></div>
+          </div>
+          <div class="actions">
+            <button class="action-btn like" data-count="155">♡ <span class="num">155</span></button>
+            <button class="action-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="校园" data-title="毕业照背后的空白角落">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70"
+                 alt="校园走廊与教室窗光，对应校园虚构叙事的年轻气息" loading="lazy">
+            <span class="badge">校园虚构</span>
+          </figure>
+          <div class="card-body">
+            <h3>毕业照背后的空白角落</h3>
+            <p>照片里少了一个人，故事从那张空白开始补全，关于未被说出口的告别。</p>
+            <div class="card-meta"><span>约 5,900 字</span><span>完结</span><span>怀旧</span></div>
+          </div>
+          <div class="actions">
+            <button class="action-btn like" data-count="103">♡ <span class="num">103</span></button>
+            <button class="action-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" hidden style="color:#8b86a3;font-size:.9rem">没有匹配到相关文本，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="feature" style="background:#f4f1fc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=70"
+             alt="摊开的旧书与暖色台灯，对应虚构情感文本编辑推荐的阅读氛围" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag-line">EDITOR'S PICK · 编辑精选</span>
+        <h2 style="margin:.3rem 0 .9rem;font-size:clamp(1.3rem,2.2vw,1.7rem)">本期最值得读的三段虚构情感文本</h2>
+        <p style="color:var(--ink-soft)">
+          编辑在每周更新的长稿中，更倾向于选择那些把情绪写得很轻、但留白很重的中短篇。
+          这类虚构文本不依赖强刺激，而是通过场景细节、对话停顿与人物的小动作，慢慢建立信任感，
+          让读者在安全的阅读距离里观察亲密关系的复杂层次。
+        </p>
+        <ul>
+          <li><strong>《雨夜图书馆的第七排书架》</strong>：以天气作为情绪节拍器，节奏控制尤为出色。</li>
+          <li><strong>《她把名字还给了自己》</strong>：罕见的克制笔法，把成长写成一次次微小的拒绝。</li>
+          <li><strong>《玻璃房里的一封未寄出的信》</strong>：叙事结构精巧，中段反转自然，伏笔回收完整。</li>
+        </ul>
+        <p style="margin-bottom:0">
+          我们建议第一次来到深夜书阁的读者，先从「自我成长」标签下的完结作品读起，
+          再进入长篇连载，这样更容易熟悉站内的叙事节奏与阅读氛围。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="logs">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-line">CREATOR LOG · 创作手记</span>
+        <h2>关于虚构叙事与写作方法的最新笔记</h2>
+        <p>创作手记记录站内作者在人物塑造、场景调度与读者反馈上的真实思考，帮助新手理解如何把虚构情感文本写得更稳。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>为什么留白比描写更有重量</h3>
+          <p>当文字不再急于把一切说满，读者的想象力会主动补全情绪。适度的留白让亲密度与陌生感同时存在，这是虚构情感文本最有效的张力来源之一。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>人物设定的三层写法：欲望、恐惧与秘密</h3>
+          <p>一个立得住的人物，通常由他想得到什么、他害怕失去什么、以及他不愿承认的秘密三层构成。三者之间的冲突，就是情节的发动机。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>场景切换的节拍控制</h3>
+          <p>长篇连载最容易失控的部分是换场。用同一个物件或同一句台词作为转场锚点，能让读者在快速切换中依然保持方向感，阅读体验会明显更顺。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>如何用对话塑造权力关系</h3>
+          <p>对话的信息量往往藏在谁先开口、谁打断、谁用短句回应。把这些问题处理好，两个人之间不需要任何说明，读者也能感知到关系中的高低与倾斜。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#f4f1fc;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-line">FAQ · 常见问答</span>
+        <h2>阅读与投稿前的常见问题</h2>
+        <p>点击下方问题可展开查看答案，内容涵盖站点定位、内容边界与投稿流程。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内内容适合哪些读者？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>深夜书阁面向已成年读者，内容以虚构情感叙事、人物设定与写作札记为主，强调文学阅读与自我探索，不鼓励未成年人访问。所有文本均为虚构创作，与现实人物、事件无关。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏与点赞数据会保存吗？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>本站的点赞与收藏为前端交互演示，状态保存在当前浏览会话中，刷新页面后会恢复初始值，用于直观展示阅读互动的反馈效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向站内投稿？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>投稿需为未公开发表的原创虚构文本，篇幅建议 3000 至 8000 字，附人物设定与创作说明。编辑会在七个工作日内回复初审结果，通过后会安排连载与手记栏目同步展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">虚构叙事与真实经历如何区分？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>站内所有条目默认均为虚构叙事，人物、地点、事件皆由作者创作，不作为任何现实记录或纪实材料使用。读者在阅读时请保持文学化的阅读心态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-line">ABOUT · 关于书阁</span>
+        <h2>深夜书阁的定位与内容准则</h2>
+      </div>
+      <div class="split">
+        <div>
+          <p>
+            深夜书阁建立于一个简单的想法：成年读者的情感阅读需求值得被认真对待。我们不追逐猎奇，
+            也不把亲密关系简化成刺激性的符号，而是希望用有质感的虚构文本，容纳那些在日常里难以开口谈论的情绪。
+          </p>
+          <p>
+            在内容准则上，站内坚持三条边界：所有故事为虚构创作；所有表达服务于人物与情绪而非感官堆叠；
+            所有条目默认面向成年读者。编辑在审稿时更看重叙事完整度与人物逻辑，而不是题材的热度。
+          </p>
+          <p style="margin-bottom:0">
+            如果你也在写这类虚构叙事作品，欢迎通过投稿入口与编辑联系。我们会为通过初审的作者提供
+            连载排期、手记专栏与读者互动的完整支持，让每一段认真写下的虚构情感文本都能被合适的人读到。
+          </p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70"
+               alt="安静的书桌与窗边绿植，对应虚构情感文本创作者的写作空间" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>今夜书阁</h3>
+        <p style="font-size:.86rem;margin:0">面向成年读者的虚构情感叙事站点，收录原创虚构文本、人物设定与创作手记，专注文学化的情感表达。</p>
+        <p class="age-tag" style="display:inline-block;margin-top:.8rem">仅限 18+ 成年读者</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#works">作品展区</a></li>
+          <li><a href="#feature">编辑精选</a></li>
+          <li><a href="#logs">创作手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作</h3>
+        <ul>
+          <li><a href="#about">投稿说明</a></li>
+          <li><a href="#logs">写作方法</a></li>
+          <li><a href="#works">题材标签</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:editor@yenight.example">编辑部邮箱</a></li>
+          <li><button class="action-btn" id="copyLink" type="button">🔗 复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 今夜书阁 · 虚构情感文本阅读与创作平台</span>
+      <span>站内全部内容均为虚构叙事，与现实中的人物、地点、事件无关。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainMenu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = mainMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var text = (card.dataset.title + ' ' + card.dataset.tag + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var numEl = likeBtn.querySelector('.num');
+    var base = parseInt(likeBtn.dataset.count, 10);
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已点赞《' + card.dataset.title + '》');
+    });
+    var favBtn = card.querySelector('.fav');
+    favBtn.addEventListener('click', function(){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制到剪贴板'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "今夜书阁",
+  "url": "https://yenight.example/",
+  "inLanguage": "zh-CN",
+  "description": "面向成年读者的虚构情感叙事站点，收录原创虚构文本、人物设定与创作手记，专注文学化的情感表达。",
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 18
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "今夜书阁编辑部",
+    "email": "editor@yenight.example"
+  }
+}
+</script>
+</body>
+</html>
