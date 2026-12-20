@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被爱豆们翻来覆去1v7_同人创作社区与投稿指南_多对一互动精选</title>
+<meta name="description" content="被爱豆们翻来覆去1v7主题同人站，提供多对一互动设定、场景精选、角色关系解析与创作投稿指南，收录分组场景与读者票选榜单。">
+<meta name="keywords" content="被爱豆们翻来覆去1v7,同人创作,多对一互动,爱豆设定,场景精选">
+<meta name="author" content="被爱豆们翻来覆去1v7">
+<meta property="og:title" content="被爱豆们翻来覆去1v7_同人创作社区与投稿指南">
+<meta property="og:description" content="多对一互动设定、场景精选与角色关系解析，收录分组场景与读者票选榜单。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --c-primary:#6c4bd6;
+  --c-primary-dark:#4b2fa8;
+  --c-accent:#ff6f5e;
+  --c-accent-soft:#ffe7e2;
+  --c-ink:#1d1b2a;
+  --c-ink-2:#4a4660;
+  --c-neutral:#f6f5fb;
+  --c-line:#e2dff0;
+  --c-white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,44,120,.12);
+  --shadow-sm:0 4px 14px rgba(60,44,120,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-neutral);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;
+  color:var(--c-primary-dark);
+  display:flex;align-items:center;gap:.5rem;flex:1 1 auto;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--c-white);border:1px solid var(--c-line);
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;color:var(--c-primary-dark);
+  cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;font-size:.94rem;
+  color:var(--c-ink-2);font-weight:600;
+}
+.main-nav a:hover{background:var(--c-accent-soft);color:var(--c-primary-dark);text-decoration:none;}
+.main-nav a.active{background:var(--c-primary);color:#fff;}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,111,94,.28),transparent 60%),
+    radial-gradient(760px 420px at 4% 110%,rgba(108,75,214,.30),transparent 62%),
+    linear-gradient(160deg,#241b46,#3a2a72 55%,#2b1f52);
+  color:#fff;padding:4.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);margin-bottom:.7rem;}
+.hero h1 span{color:#ffb9ae;}
+.hero .lede{font-size:1.05rem;color:#e2ddf6;max-width:38rem;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;}
+.badge{
+  display:inline-block;padding:.28rem .75rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fff;
+}
+.badge.accent{background:var(--c-accent);border-color:var(--c-accent);}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--c-accent);color:#fff;box-shadow:0 8px 22px rgba(255,111,94,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#ff5744;}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure figcaption{font-size:.78rem;color:#cfc8ec;padding:.55rem .8rem;background:rgba(0,0,0,.25);}
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.9rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--c-primary-dark);background:#efeafd;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);color:var(--c-ink);}
+.section-head p{color:var(--c-ink-2);margin:0;}
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--c-white);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cbbcf7;}
+.card-thumb{aspect-ratio:16/9;overflow:hidden;background:#e9e4f8;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-body{padding:1.05rem 1.1rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.06rem;margin:0;}
+.card-body p{font-size:.92rem;color:var(--c-ink-2);margin:0;}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+  background:#efeafd;color:var(--c-primary-dark);
+}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-top:auto;padding-top:.6rem;}
+.link-more{font-weight:700;font-size:.9rem;}
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--c-white);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;}
+.search-box input{
+  flex:1 1 auto;min-width:0;padding:.6rem .9rem;border:1px solid var(--c-line);
+  border-radius:10px;font-size:.94rem;color:var(--c-ink);background:#fbfaff;
+}
+.chip-row{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  padding:.4rem .85rem;border-radius:999px;border:1px solid var(--c-line);background:#fff;
+  font-size:.86rem;font-weight:600;color:var(--c-ink-2);cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--c-ink-2);
+  background:#fff;border:1px dashed var(--c-line);border-radius:var(--radius);
+}
+/* featured / split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--c-line);}
+.split figcaption{font-size:.78rem;color:var(--c-ink-2);padding:.5rem .75rem;background:#fff;border-top:1px solid var(--c-line);}
+.split h3{font-size:1.2rem;}
+.prose p{color:var(--c-ink-2);}
+.prose ul{padding-left:1.2rem;color:var(--c-ink-2);}
+.prose li{margin-bottom:.4rem;}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.2rem 1.1rem;
+  position:relative;transition:box-shadow .2s ease,transform .2s ease;
+}
+.step:hover{box-shadow:var(--shadow-sm);transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--c-primary);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;color:var(--c-ink-2);margin:0;}
+/* article list */
+.article-list{display:grid;gap:1rem;}
+.article-item{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.article-item:hover{border-color:#cbbcf7;box-shadow:var(--shadow-sm);}
+.article-item h3{font-size:1.05rem;margin-bottom:.35rem;}
+.article-item p{font-size:.92rem;color:var(--c-ink-2);margin:0;}
+.article-actions{display:flex;flex-direction:column;gap:.5rem;align-items:flex-end;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--c-line);
+  background:#fbfaff;border-radius:999px;padding:.35rem .8rem;font-size:.85rem;font-weight:700;
+  color:var(--c-ink-2);cursor:pointer;transition:all .18s ease;white-space:nowrap;
+}
+.act-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.act-btn.liked{background:var(--c-accent-soft);border-color:var(--c-accent);color:#c03421;}
+.act-btn.saved{background:#e7f6ef;border-color:#2e9e6d;color:#1d7a52;}
+.article-more{display:none;margin-top:.8rem;font-size:.9rem;color:var(--c-ink-2);border-top:1px dashed var(--c-line);padding-top:.7rem;}
+.article-more.open{display:block;}
+.comment-toggle{border:none;background:none;color:var(--c-primary-dark);font-weight:700;font-size:.86rem;cursor:pointer;padding:.2rem 0;text-align:left;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--c-ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--c-primary-dark);}
+.faq-q .plus{color:var(--c-primary);font-size:1.2rem;flex:0 0 auto;transition:transform .2s ease;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--c-ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.4rem .8rem;}
+.stat strong{display:block;font-size:1.7rem;color:var(--c-primary-dark);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--c-ink-2);}
+/* footer */
+.site-footer{background:#221a3f;color:#cfc8ec;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#d9d2f5;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#a79fca;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(60,44,120,.35);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--c-primary-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d1b2a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:90;background:rgba(29,27,42,.62);
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal.show{display:grid;}
+.modal-card{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+}
+.modal-card h3{font-size:1.2rem;}
+.modal-card p,.modal-card li{font-size:.93rem;color:var(--c-ink-2);}
+.modal-close{
+  margin-top:1rem;background:var(--c-primary);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.4rem;font-weight:700;cursor:pointer;
+}
+/* responsive */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--c-line);padding:.6rem 1.1rem 1rem;box-shadow:var(--shadow-sm);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .header-inner{position:relative;}
+  .split{grid-template-columns:1fr;}
+  .article-item{grid-template-columns:1fr;}
+  .article-actions{flex-direction:row;flex-wrap:wrap;align-items:center;}
+  .hero{padding:2.8rem 0 2.4rem;}
+}
+@media (max-width:560px){
+  .card-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{padding:.8rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">1v7</span><span>被爱豆们翻来覆去1v7</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">主题首页</a></li>
+        <li><a href="#scenes">场景精选</a></li>
+        <li><a href="#guide">设定解析</a></li>
+        <li><a href="#submit">投稿指南</a></li>
+        <li><a href="#feed">创作动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge accent">多对一互动</span>
+          <span class="badge">同人创作</span>
+          <span class="badge">场景档案</span>
+        </div>
+        <h1>被爱豆们翻来覆去1v7的<span>多对一互动设定</span>档案馆</h1>
+        <p class="lede">本站围绕"被爱豆们翻来覆去1v7"这一创作母题，整理多对一关系下的角色组合、场景节奏与情绪推进方式。我们用可检索的场景卡片、结构解析和投稿指引，把脑内一闪而过的画面，落成可以反复阅读与修改的完整文本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes" data-scroll>浏览场景精选</a>
+          <a class="btn btn-ghost" href="#submit" data-scroll>查看投稿入口</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="舞台灯光下的多位表演者与观众席，呼应被爱豆们翻来覆去1v7的舞台题材" width="900" height="600" loading="eager">
+        <figcaption>舞台、后台与待机室，是"被爱豆们翻来覆去1v7"最常见的三类场域。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SCENE ARCHIVE</span>
+        <h2>场景精选：让"1v7"拥有具体的时间与地点</h2>
+        <p>同一个多对一设定，放在不同场域里会生长出完全不同的情绪。下面的场景卡片按节奏与氛围分组，点击标签可筛选，也可以直接用关键词搜索"被爱豆们翻来覆去1v7"相关条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="sceneSearch" class="sr-only" style="position:absolute;left:-9999px">搜索场景</label>
+          <input type="search" id="sceneSearch" placeholder="搜索场景，如：后台、夜训、雨夜…" autocomplete="off">
+          <button class="btn btn-primary" type="button" id="searchBtn" style="padding:.55rem 1.1rem;box-shadow:none;">搜索</button>
+        </div>
+        <div class="chip-row" role="group" aria-label="场景标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="舞台">舞台</button>
+          <button class="chip" data-tag="后台">后台</button>
+          <button class="chip" data-tag="日常">日常</button>
+          <button class="chip" data-tag="情绪">情绪</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="sceneGrid">
+        <article class="card" data-tag="舞台" data-title="谢幕之后 encore 后台通道">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="演出结束后灯光明亮的后台通道，多位成员准备离场，对应被爱豆们翻来覆去1v7的散场场景" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">舞台</span>
+            <h3>谢幕之后：后台通道的七人回声</h3>
+            <p>灯光收束后，走廊里还留着返场的热度。这个场景的重点不在于喧闹，而在于七个人散去速度不同，留下谁在原地等一句话。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" type="button" data-count="128">♥ 喜欢 <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="后台" data-title="待机室的八把椅子">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=70" alt="排练室里整齐摆放的椅子与镜子，适合被爱豆们翻来覆去1v7的待机室设定" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">后台</span>
+            <h3>待机室的八把椅子</h3>
+            <p>八把椅子意味着多出来的空位。把镜头放在空位上，观察谁会先坐下、谁站着、谁顺手把自己的外套搭上去，多对一关系就有了层次。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" type="button" data-count="96">♥ 喜欢 <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-title="凌晨的便利店巡礼">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=70" alt="深夜便利店的暖色灯光与货架，作为被爱豆们翻来覆去1v7的日常场景参考" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">日常</span>
+            <h3>凌晨的便利店巡礼</h3>
+            <p>训练结束后的深夜，八个人挤在同一排货架前。日常场景是稀释强烈情绪的方式，适合铺垫"翻来覆去"的反复感。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" type="button" data-count="143">♥ 喜欢 <b>143</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情绪" data-title="雨夜的练习室地板">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="雨天窗外的练习室地板与倒影，对应被爱豆们翻来覆去1v7的雨季情绪场景" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">情绪</span>
+            <h3>雨夜的练习室地板</h3>
+            <p>雨声盖住脚步声，窗玻璃上留下重叠的倒影。这个场景适合处理沉默与僵持，八个人共用同一种克制的呼吸节奏。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" type="button" data-count="87">♥ 喜欢 <b>87</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="舞台" data-title="彩排失误后的第六排">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="空场彩排的舞台与看台第六排座位，对应被爱豆们翻来覆去1v7的彩排场景" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">舞台</span>
+            <h3>彩排失误后的第六排</h3>
+            <p>动作慢半拍的那一刻，所有人的视线都汇向同一个人。多对一的结构在这里显影：七双眼睛只有一个方向。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" type="button" data-count="112">♥ 喜欢 <b>112</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-title="宿舍阳台的晾衣绳">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502672023488-70e25813eb80?auto=format&fit=crop&w=800&q=70" alt="清晨宿舍阳台与晾衣绳，暖色调，对应被爱豆们翻来覆去1v7的宿舍日常" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">日常</span>
+            <h3>宿舍阳台的晾衣绳</h3>
+            <p>最早起床的人先挂上自己的衣服，最后一件总是多出来的那件。用物品的次序代替对话，是"1v7"设定里非常好用的细节机关。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" type="button" data-count="74">♥ 喜欢 <b>74</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的场景，试试换一个关键词，或点击"全部"查看完整档案。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-block:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">STRUCTURE NOTES</span>
+        <h2>设定解析：多对一的张力从哪里来</h2>
+        <p>"被爱豆们翻来覆去1v7"并不是简单的人数差，而是权力、注意力与情绪回路的分配问题。我们把常见写法拆成三层，方便写作者对照检查。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485579149621-3123dd979885?auto=format&fit=crop&w=900&q=70" alt="录音棚内的麦克风与谱架，对应被爱豆们翻来覆去1v7中反复录制的设定细节" width="900" height="600" loading="lazy">
+          <figcaption>反复录制与反复排练，是多对一关系建立惯性的最好借口。</figcaption>
+        </figure>
+        <div class="prose">
+          <h3>第一层：注意力的分配</h3>
+          <p>在七个人同时在场的情况下，目光的落点就是叙事的重心。写作者可以先决定"谁在看、谁没看、谁假装没看"，再决定对话的走向。当所有人都朝同一个方向分配注意力，多对一的压迫感自然出现，不必依赖形容词堆叠。</p>
+          <h3>第二层：节奏的往复</h3>
+          <p>"翻来覆去"强调的是一种重复。同一句话在不同段落被重新提起，每次都带一点偏差，读者便会感到时间在原地打转。建议为每段设置一个可复现的动作：关灯、递水、扶正耳返，让重复有落点。</p>
+          <h3>第三层：后果的可信度</h3>
+          <p>多对一的场景容易写得过满，因此更需要收束。把结果控制在可承担的范围内：一次沉默、一段道歉、一扇没关严的门。可信的后果，会让被爱豆们翻来覆去1v7的设定更像是真实发生过的事。</p>
+          <ul>
+            <li>先写场域，再写人物顺序，最后写一句台词。</li>
+            <li>让道具承担信息，减少直接的心理描写。</li>
+            <li>结尾保留一处未解决，方便续写与投稿接龙。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">HOW TO SUBMIT</span>
+        <h2>投稿指南：四步完成一次场景提交</h2>
+        <p>无论你是第一次尝试"被爱豆们翻来覆去1v7"主题，还是已经积累了不少片段，都可以按照下面的流程整理稿件。我们更看重场景的完整度和细节可信度，而不是字数。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定场域</h3>
+          <p>先写下时间、地点与在场人数。场域确定后，角色的站位和行动范围也就有了边界，避免情节漂移。</p>
+        </div>
+        <div class="step">
+          <h3>排列出场顺序</h3>
+          <p>在七位爱豆中排出先后介入的顺序。谁先开口、谁最后离场，直接决定多对一关系的强弱变化。</p>
+        </div>
+        <div class="step">
+          <h3>埋入重复动作</h3>
+          <p>安排一个反复出现的动作或物件，作为节奏锚点。它能让"翻来覆去"的感受被读者直接捕捉到。</p>
+        </div>
+        <div class="step">
+          <h3>提交与互评</h3>
+          <p>整理成文档后从下方入口提交。编辑会在一周内给出结构反馈，优秀条目将进入场景精选与读者票选榜。</p>
+        </div>
+      </div>
+      <div class="hero-actions" style="margin-top:1.8rem;">
+        <button class="btn btn-primary" type="button" id="submitOpen">打开投稿入口</button>
+        <button class="btn" type="button" id="copyLink" style="background:#fff;border:1.5px solid var(--c-line);color:var(--c-primary-dark);">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed" style="background:#fff;border-block:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COMMUNITY FEED</span>
+        <h2>创作动态：近期上架的"1v7"主题条目</h2>
+        <p>这里是社区最近提交并通过初审的条目摘要。可以点赞、收藏，也可以展开更多内容查看完整简介与读者评论。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article-item">
+          <div>
+            <h3>返场九十秒：舞台边的第七个人</h3>
+            <p>以返场倒数九十秒为时间轴，八个人必须在同一段旋律里完成站位调整，冲突来自谁愿意退到舞台边缘。</p>
+            <div class="article-more">
+              <p>作者把台词压到极少，用耳返里的电流声和观众的喊声交替推进。亮点在于结尾没有给任何人一个明确的安慰，而是停在了重新亮起的追光灯上。适合作为被爱豆们翻来覆去1v7系列的开篇条目阅读。</p>
+              <p><strong>读者评论：</strong>"站位调度写得太清楚，读的时候脑子里自动有了镜头。"</p>
+            </div>
+            <button class="comment-toggle" type="button" data-toggle>展开更多内容 ▾</button>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn like-btn" type="button" data-count="214">♥ 喜欢 <b>214</b></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div>
+            <h3>练习室的第十三次重录</h3>
+            <p>同一支舞蹈被反复重录十三次，疲惫让人物的反应变得迟钝，也让原本克制的情绪在第十三次终于松动。</p>
+            <div class="article-more">
+              <p>条目采用编号段落，每一段对应一次重录，这种形式天然贴合"翻来覆去"的题眼。作者在第十三次记录里加入了一个很小的失误，让多对一的紧张关系从纪律层面转向关心层面。</p>
+              <p><strong>读者评论：</strong>"编号结构很聪明，越读到后面越能感到累。"</p>
+            </div>
+            <button class="comment-toggle" type="button" data-toggle>展开更多内容 ▾</button>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn like-btn" type="button" data-count="176">♥ 喜欢 <b>176</b></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div>
+            <h3>宿舍熄灯后的三分钟</h3>
+            <p>熄灯后只允许三分钟交谈，八个人轮流说话，台词字数被严格限制，形成一种奇特的压迫节奏。</p>
+            <div class="article-more">
+              <p>时间限制是这个条目最出色的设定。每个人都要在三分钟里争取被听见的机会，多对一关系从"人数"转为"顺序"。被爱豆们翻来覆去1v7的主题在这里被处理得非常轻，却足够有回味。</p>
+              <p><strong>读者评论：</strong>"三分钟的组合太妙了，读完想自己试写一篇。"</p>
+            </div>
+            <button class="comment-toggle" type="button" data-toggle>展开更多内容 ▾</button>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn like-btn" type="button" data-count="153">♥ 喜欢 <b>153</b></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div>
+            <h3>机场到达口的八件行李</h3>
+            <p>行程结束后在机场到达口汇合，八件行李堆在一起，混乱的秩序成为人物关系的直观隐喻。</p>
+            <div class="article-more">
+              <p>行李是一个非常好的可视化道具：谁的箱子被别人的压住，谁先伸手去扶，都能读出人物性格。作者没有写任何直接的冲突，却让人人都感到不舒服，这种克制值得借鉴。</p>
+              <p><strong>读者评论：</strong>"行李这个点子真的好，画面感很强。"</p>
+            </div>
+            <button class="comment-toggle" type="button" data-toggle>展开更多内容 ▾</button>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn like-btn" type="button" data-count="131">♥ 喜欢 <b>131</b></button>
+            <button class="act-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">BY THE NUMBERS</span>
+        <h2>社区数据与读者票选</h2>
+        <p>这些数字来自本站场景档案与读者票选的统计结果，用来衡量哪一类场域最受关注。票选结果每月更新，也会影响后续精选的主题倾斜。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,268</strong><span>已收录场景条目</span></div>
+        <div class="stat"><strong>7.4</strong><span>平均在场人数</span></div>
+        <div class="stat"><strong>92%</strong><span>关联"多对一"标签</span></div>
+        <div class="stat"><strong>4,910</strong><span>累计点赞次数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于"被爱豆们翻来覆去1v7"主题的定位、投稿要求与阅读方式，下面这些问题被问得最多。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">"1v7"指的是人数固定为八人吗？<span class="plus">+</span></button>
+          <div class="faq-a">不一定。站内多数条目采用八人结构，但核心是"一人面对多人"的注意力关系。人数可以随场景调整，只要多对一的张力成立，就属于这个母题的范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿需要写完整故事吗？<span class="plus">+</span></button>
+          <div class="faq-a">不强制。我们接受完整的短篇，也接受有明确场域与动作的单场景片段。只要符合结构解析中提到的三层要求，处理得当，片段同样可以进入精选。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">场景卡片的标签怎么理解？<span class="plus">+</span></button>
+          <div class="faq-a">标签按场域与情绪划分：舞台与后台偏重调度和秩序，日常偏重节奏与惯性，情绪偏向沉默和僵持。筛选时可以先锁定标签，再用搜索框缩小范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么强调"翻来覆去"的重复感？<span class="plus">+</span></button>
+          <div class="faq-a">重复是这类关系最直观的表现方式。反复出现的动作、物件或台词，能让读者感到时间并没有真正前进，而这正是多对一场景中情绪难以消散的原因。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本站内容与真实人物有关吗？<span class="plus">+</span></button>
+          <div class="faq-a">站内条目均为同人设定与虚构场景，角色名称与关系由作者自创。我们鼓励写作者把重点放在场景结构与人物互动上，而不是依附于现实中的具体信息。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>被爱豆们翻来覆去1v7</h3>
+        <p>一个专注多对一互动设定的同人创作站点。我们用场景档案、结构解析与投稿指引，帮助写作者把脑内的画面整理成可读、可改、可续的文本。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">主题首页</a></li>
+          <li><a href="#scenes">场景精选</a></li>
+          <li><a href="#guide">设定解析</a></li>
+          <li><a href="#submit">投稿指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与社区</h3>
+        <ul>
+          <li><a href="#feed">创作动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#" id="footerSubmit">投稿入口</a></li>
+          <li><a href="#scenes">标签筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 被爱豆们翻来覆去1v7 · 同人创作主题站</span>
+      <span>页面内容为虚构创作设定，仅用于同人写作交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请按以下格式整理稿件，主题写"被爱豆们翻来覆去1v7"，正文包含四部分内容：</p>
+    <ul>
+      <li>场域：时间、地点、在场人数与站位</li>
+      <li>顺序：七位爱豆的介入先后与离场顺序</li>
+      <li>锚点：反复出现的动作或物件</li>
+      <li>收束：一次可信的后果与一处未解决</li>
+    </ul>
+    <p>提交后编辑会在一周内反馈结构意见，通过初审的条目将进入创作动态列表，参与读者票选。</p>
+    <p style="font-size:.86rem;color:#6a6684;">投稿邮箱：submit@1v7-scene.example</p>
+    <button class="modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 移动端导航折叠 */
+  var navToggle = $('#navToggle'), mainNav = $('#mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+      $$('#mainNav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 场景筛选 */
+  var grid = $('#sceneGrid');
+  var cards = $$('.card', grid);
+  var emptyTip = $('#emptyTip');
+  var activeTag = 'all';
+  var searchInput = $('#sceneSearch');
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-title')||'')).toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  $$('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      $$('.chip').forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  var searchBtn = $('#searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(!(searchInput.value||'').trim()){ showToast('已显示全部场景'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞状态 */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var num = base + (liked ? 1 : 0);
+      btn.querySelector('b').textContent = num;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这条内容点亮喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏状态切换 */
+  $$('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* 评论/更多内容展开 */
+  $$('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var more = btn.parentNode.querySelector('.article-more');
+      if(!more) return;
+      var open = more.classList.toggle('open');
+      btn.textContent = open ? '收起内容 ▴' : '展开更多内容 ▾';
+    });
+  });
+
+  /* FAQ 折叠 */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = $('#submitModal');
+  function openModal(){ modal.classList.add('show'); $('.modal-close').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  $('#submitOpen').addEventListener('click', openModal);
+  $('#footerSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  $('#modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 复制链接 */
+  var copyBtn = $('#copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "被爱豆们翻来覆去1v7",
+      "description": "多对一互动设定的同人创作站点，提供场景精选、结构解析与投稿指南。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "被爱豆们翻来覆去1v7",
+      "url": "https://example.com/",
+      "description": "专注多对一互动设定与同人场景写作的主题站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "\"1v7\"指的是人数固定为八人吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。站内多数条目采用八人结构，但核心是一人面对多人的注意力关系，人数可以随场景调整。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "投稿需要写完整故事吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不强制。完整短篇和带有明确场域与动作的单场景片段都可以投稿。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么强调翻来覆去的重复感？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "重复是这类关系最直观的表现方式，反复出现的动作、物件或台词能强化多对一场景中情绪难以消散的感受。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
